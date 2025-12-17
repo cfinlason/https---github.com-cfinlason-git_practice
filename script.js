@@ -6,3 +6,4 @@ button.addEventListener("click", () => {
 });
 
 console.log("script loaded");
+console.log("Lets Get Started");
